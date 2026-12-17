@@ -243,9 +243,8 @@ menjadi bagian dari proses riset dan pembanding.
 ## Sumber dan referensi
 
 - Ultralytics YOLO (court keypoint, shuttle, dan pose pemain): https://github.com/ultralytics/ultralytics (AGPL-3.0)
-- Model shuttle multi-frame (`shuttle.pt`) memakai bobot TrackNetV3 dan InpaintNet dari
-  https://github.com/qaz812345/TrackNetV3, berdasarkan metode TrackNet (Huang dkk., 2019)
+- Shuttlecock Dataset : https://universe.roboflow.com/mathieu-cartron/shuttlecock-cqzy3
+- Court Keypoint Dataset : https://universe.roboflow.com/learning-9i34b/badminton-court-keypoint-dataset
 - ByteTrack (ide tracking pemain): https://github.com/ifzhang/ByteTrack
 - Roboflow (pelabelan dataset): https://roboflow.com
 
-Proyek ini dibuat untuk tugas kuliah dan tidak digunakan untuk tujuan komersial.
