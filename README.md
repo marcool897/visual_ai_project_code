@@ -1,4 +1,4 @@
-# visual_ai_project_code# Badminton AI: Analisis Video Badminton Otomatis
+# Badminton AI: Analisis Video Badminton Otomatis
 
 Proyek tugas kuliah Binus (non-komersial). Sistem ini menerima video pertandingan badminton, lalu secara otomatis
 mendeteksi lapangan, pemain, dan shuttlecock, menemukan setiap smash beserta kecepatannya, dan menghasilkan
