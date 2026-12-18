@@ -1,5 +1,5 @@
 # Badminton AI: Analisis Video Badminton Otomatis
-LINK WEBSITE : shuttlesight.vercel.app
+LINK WEBSITE : [shuttlesight.vercel.app](https://shuttlesight.vercel.app/).
 Proyek tugas kuliah Binus (non-komersial). Sistem ini menerima video pertandingan badminton, lalu secara otomatis
 mendeteksi lapangan, pemain, dan shuttlecock, menemukan setiap smash beserta kecepatannya, dan menghasilkan
 video beranotasi serta data analitik untuk ditampilkan di website.
